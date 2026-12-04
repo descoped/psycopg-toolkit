@@ -6,7 +6,7 @@ on:
 
 env:
   # uv version used by CI; kept current by Renovate. Pinned so CI resolves and builds like the lockfile was made.
-  UV_VERSION: '0.13.9'
+  UV_VERSION: '0.13.13'
   PYTHON_VERSION: '3.11'
 
 jobs:
