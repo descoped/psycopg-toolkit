@@ -29,8 +29,9 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          # Public repo: never act on fork PRs (untrusted content); bots are not allowed (default).
+          # Public repo: never act on fork PRs (untrusted content). Only the two bots that update dependencies are allowed.
           allow_fork_prs: "false"
+          allowed_bots: "renovate[bot],descopedbot[bot]"
           # Official code-review plugin: parallel review agents, confidence-scored findings,
           # CLAUDE.md compliance. With --comment it always posts (inline comments per issue,
           # or a "No issues found" summary). It skips PRs it has already reviewed.
